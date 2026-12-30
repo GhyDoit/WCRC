@@ -1,0 +1,35 @@
+{
+  "cpu": "13th Gen Intel(R) Core(TM) i9-13900HX",
+  "affinity": 4,
+  "logical_cpu": 2,
+  "threads": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "version": "0.3.31.188.0",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "threadpoolctl": "3.6.0",
+  "windows": [
+    "11",
+    "10.0.26300",
+    "SP0",
+    "Multiprocessor Free"
+  ],
+  "warmup_days": 5,
+  "days": 334,
+  "rounds": 3,
+  "start": "2026-01-01",
+  "end": "2026-12-10",
+  "median_ms": 4.153709580840697,
+  "original_cpu_match": true,
+  "original_numpy_match": true,
+  "original_python_match": true,
+  "original_affinity_match": true
+}
